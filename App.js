@@ -2,11 +2,11 @@ import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import LoginScreen from "./src/screens/LoginScreen";
 import CadastroScreen from "./src/screens/CadastroScreen";
-import HomeScreen from "./src/screens/HomeScreen";
-import TarefasScreen from "./src/screens/TarefasScreen";
-import TarefaDetalheScreen from "./src/screens/TarefaDetalheScreen";
-import UsuariosScreen from "./src/screens/UsuariosScreen";
-import PostsScreen from "./src/screens/PostsScreen";
+// import HomeScreen from "./src/screens/HomeScreen";
+// import TarefasScreen from "./src/screens/TarefasScreen";
+// import TarefaDetalheScreen from "./src/screens/TarefaDetalheScreen";
+// import UsuariosScreen from "./src/screens/UsuariosScreen";
+// import PostsScreen from "./src/screens/PostsScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -24,7 +24,7 @@ export default function App() {
           component={CadastroScreen}
           options={{ title: "Cadastro" }}
         />
-        <Stack.Screen
+        {/* <Stack.Screen
           name="Home"
           component={HomeScreen}
           options={{ title: "Painel" }}
@@ -49,7 +49,7 @@ export default function App() {
           name="Posts"
           component={PostsScreen}
           options={{ title: "Posts" }}
-        />
+        /> */}
       </Stack.Navigator>
     </NavigationContainer>
   );
